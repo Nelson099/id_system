@@ -1,0 +1,36 @@
+2025-05-19 17:16:44 - Session: Array
+(
+    [bursar_id] => 1
+    [bursar_first_name] => Isaack
+    [bursar_last_name] => Fidelis
+    [bursar_email] => isaack@gmail.com
+    [admin_logged_in] => 1
+    [admin_email] => nelsongadson099@gmail.com
+    [admin_name] => Nelson Gadson
+)
+
+2025-05-19 17:16:44 - HOD ID not set. Redirecting to login.php
+2025-05-19 17:16:46 - Session: Array
+(
+    [bursar_id] => 1
+    [bursar_first_name] => Isaack
+    [bursar_last_name] => Fidelis
+    [bursar_email] => isaack@gmail.com
+    [admin_logged_in] => 1
+    [admin_email] => nelsongadson099@gmail.com
+    [admin_name] => Nelson Gadson
+)
+
+2025-05-19 17:16:46 - HOD ID not set. Redirecting to login.php
+2025-05-19 17:16:55 - Session: Array
+(
+    [bursar_id] => 1
+    [bursar_first_name] => Isaack
+    [bursar_last_name] => Fidelis
+    [bursar_email] => isaack@gmail.com
+    [admin_logged_in] => 1
+    [admin_email] => nelsongadson099@gmail.com
+    [admin_name] => Nelson Gadson
+)
+
+2025-05-19 17:16:55 - HOD ID not set. Redirecting to login.php
